@@ -1,0 +1,65 @@
+body
+{
+    background-image:url('bgimg.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+h1
+{
+    font-size: 100px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align:center;
+    line-height: 2;
+    color: white;
+}
+.card
+{
+    flex: 1;
+    min-width: 140px;
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.card h3
+{
+    margin: 10px 0 4px;
+    color: gold;
+}
+.card p
+{
+    margin: 0;
+    font-size: 14px;
+    color: gold;
+}
+.menu
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between;
+    padding: 40px 20px;
+}
+.dead3
+{   
+    background-color: beige;
+    position: absolute;
+    right: 100px;
+    justify-content: space-around;
+    font-size: 22px;
+}
+.foot
+{
+color:azure;
+padding-bottom: 10%;
+text-align: center;
+}

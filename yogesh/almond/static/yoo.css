@@ -1,0 +1,65 @@
+body
+{
+    background-image:url('bgimg.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.dead3
+{   
+    background-color: beige;
+    position: absolute;
+    right: 100px;
+    justify-content: space-around;
+    font-size: 30px;
+}
+h1
+{
+    font-size: 160px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color: white;
+}
+.p1
+{
+    flex: 1;
+    min-width: 140px;
+    background:white;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+.p1 img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.p1 h3
+{
+    margin: 10px 0 4px;
+    color: gold;
+}
+.p1 p
+{
+    margin: 0;
+    font-size: 14px;
+    color: gold;
+}
+.persons
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 40px 20px;
+}
+.foot
+{
+color:azure;
+padding-top: 2%;
+text-align: center;
+}

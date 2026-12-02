@@ -1,0 +1,58 @@
+body
+{
+    background-image:url('bgimg.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+h1
+{
+    font-size: 50px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color: greenyellow;
+}
+h2
+{
+    font-size: 25px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:greenyellow;
+}
+#id1
+{
+    font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: center;
+    line-height: 2;
+    color: goldenrod;
+}
+#id2
+{
+    font-size: 28px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: center;
+    line-height: 2;
+    color:burlywood;
+}
+.res
+{   
+    background-color: beige;
+    position: absolute;
+    right: 100px;
+    justify-content: space-around;
+    font-size: 40px;
+}
+.foot
+{
+color:azure;
+padding-top: 22%;
+text-align: center;
+}
+    
